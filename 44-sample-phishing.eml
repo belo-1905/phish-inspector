@@ -1,0 +1,49 @@
+Return-Path: <bounce@mail-blast.top>
+Received: from mail-blast.top (mail-blast.top [185.234.72.19])
+	by mx.example.com (Postfix) with ESMTPS id 4F1C2A0B1
+	for <you@example.com>; Tue, 06 Jan 2026 03:14:22 +0000 (UTC)
+Received: from localhost (localhost [127.0.0.1])
+	by mail-blast.top (Postfix) with ESMTP id 9A2C77E1
+	for <you@example.com>; Tue, 06 Jan 2026 03:14:19 +0000 (UTC)
+Authentication-Results: mx.example.com; spf=fail (sender IP is 185.234.72.19)
+	smtp.mailfrom=mail-blast.top; dkim=fail (no key for paypal-secure-verify.top)
+	header.d=paypal-secure-verify.top; dmarc=fail action=none
+	header.from=paypal-secure-verify.top
+From: "PayPal Service" <service@paypal-secure-verify.top>
+Reply-To: paypal.helpdesk2026@gmail.com
+To: you@example.com
+Subject: Urgent: your PayPal account has been suspended
+Date: Tue, 06 Jan 2026 03:14:19 +0000
+Message-ID: <20260106031419.9A2C77E1@mail-blast.top>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset="utf-8"
+
+Dear customer,
+
+We detected unusual activity on your PayPal account and it has been suspended
+temporarily. To restore access you must confirm your identity within 24 hours.
+
+Verify your account here: http://185.234.72.19/paypal/login.php
+
+If you do not confirm your identity, your account will be closed and the funds
+held for 180 days.
+
+Thank you,
+PayPal Security Team
+
+--b1
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear customer,</p>
+<p>We detected <b>unusual activity</b> on your PayPal account and it has been
+suspended temporarily. To restore access you must confirm your identity
+<strong>within 24 hours</strong>.</p>
+<p><a href="http://185.234.72.19/paypal/login.php">https://www.paypal.com/signin</a></p>
+<p>If you do not confirm your identity, your account will be closed.</p>
+</body></html>
+
+--b1--

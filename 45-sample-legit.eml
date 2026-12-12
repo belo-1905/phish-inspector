@@ -1,0 +1,23 @@
+Return-Path: <notifications@github.com>
+Received: from out-25.smtp.github.com (out-25.smtp.github.com [192.30.252.201])
+	by mx.example.com (Postfix) with ESMTPS id 7B21C9F04
+	for <you@example.com>; Mon, 05 Jan 2026 16:02:11 +0000 (UTC)
+Received: from github.com (unknown [10.0.0.9])
+	by out-25.smtp.github.com (Postfix) with ESMTP id 3C19A0B77
+	for <you@example.com>; Mon, 05 Jan 2026 16:02:09 +0000 (UTC)
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=github.com;
+	dkim=pass header.d=github.com; dmarc=pass header.from=github.com
+From: GitHub <notifications@github.com>
+To: you@example.com
+Subject: [belo-1905/password-auditor] Issue opened
+Date: Mon, 05 Jan 2026 16:02:08 +0000
+Message-ID: <belo-1905/password-auditor/issues/1@github.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Someone opened an issue in your repository.
+
+  #1  Document the breach-check timeout
+  https://github.com/belo-1905/password-auditor/issues/1
+
+You are receiving this because you are watching this repository.
